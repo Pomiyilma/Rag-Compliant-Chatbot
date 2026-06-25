@@ -3,7 +3,7 @@ import os
 from dotenv import load_dotenv
 from huggingface_hub import InferenceClient
 
-from rag_retriever import retrieve
+from src.rag_retriever import retrieve
 
 # ===================================================
 # LOAD TOKEN
@@ -146,4 +146,3 @@ if __name__ == "__main__":
         print(
             f"{s['score']:.4f}"
         )
-        
