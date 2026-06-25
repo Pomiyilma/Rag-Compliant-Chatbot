@@ -13,6 +13,11 @@ This project builds an end-to-end **Retrieval-Augmented Generation (RAG) system*
 
 This system retrieves the most relevant complaint narratives from a large complaint database and uses a Large Language Model (LLM) to generate evidence-based answers grounded in real customer experiences.
 
+
+```text
+Basically I built an enterprise-style RAG pipeline that enables stakeholders to query over 1.3M+ financial complaint excerpts and receive evidence-backed insights through semantic retrieval and LLM-powered analysis.
+```
+
 ---
 
 ## Business Problem
